@@ -1170,6 +1170,54 @@
         transform: translateY(0);
       }
 
+      /* Naming box */                                                                                                    
+      .naming {                                                                                                                 
+        padding: 2rem 0;                                                                                                        
+      }                                                                                                            
+      .naming-box {                                                                                                             
+        display: flex;                                                                                                          
+        align-items: flex-start;                                                                                                
+        gap: 1rem;                                                                                                              
+        max-width: 1180px;                                                                                                       
+        margin: 0 auto;                                                                                                         
+        padding: 1.25rem 1.5rem;                                                                                                
+        border: 1px solid var(--border, #2a2d35);                                                                               
+        border-radius: 10px;                                                                                                    
+        background: var(--bg-card, #12141a);                                                                                    
+        position: relative;                                                                                                     
+      }                                                                                                                         
+      .naming-box::before {                                                                                                     
+        content: "";                                                                                                            
+        position: absolute;                                                                                                     
+        inset: -1px;                                                                                                            
+        border-radius: 10px;                                                                                                    
+        padding: 1px;                                                                                                           
+        background: linear-gradient(135deg, rgba(0,212,255,.25), transparent 60%);                                              
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);                                         
+        -webkit-mask-composite: xor;                                                                                            
+        mask-composite: exclude;                                                                                                
+        pointer-events: none;                                                                                                   
+      }                                                                                                                         
+      .naming-icon {                                                                                                            
+        font-size: 1.6rem;                                                                                                      
+        line-height: 1;                                                                                                         
+        flex-shrink: 0;                                                                                                         
+        margin-top: 2px;                                                                                                        
+      }                                                                                                                         
+      .naming-text p {                                                                                                          
+        margin: 0;                                                                                                              
+        font-size: 0.80rem;                                                                                                     
+        line-height: 1.7;                                                                                                       
+        color: var(--txt1);                                                                                  
+      }                                                                                                                         
+      .naming-text p + p {                                                                                                      
+        margin-top: 0.5rem;                                                                                                     
+      }                                                                                                                         
+      .naming-text b {                                                                                                          
+        color: var(--cyan, #00d4ff);                                                                                            
+        font-weight: 600;                                                                                                       
+      }                                                                                                                         
+      
       /* ═══════════ RESPONSIVE ENHANCEMENTS ═══════════
          Desktop : 1025px〜
          Tablet  : 601px〜1024px
@@ -1525,6 +1573,22 @@
       </div>
     </section>
 
+    <section class="naming">                                                                                                  
+      <div class="container">                                                                                                 
+        <div class="naming-box reveal">                                                                                       
+          <div class="naming-icon">🪶</div>                                                                                   
+          <div class="naming-text">                                                                                           
+            <p class="naming-ja l-ja" lang="ja">                                                                              
+              POLCA は <b>POLars Cool Application</b> から、Woo は<b>Woodpecker（キツツキ）</b>の略で、情報の掘り出し・検索・キュレーションの連想から <b>POLCA-Woo</b> と名付けました。     
+            </p>                                                                                                              
+            <p class="naming-en l-en" lang="en">                                                                              
+              Named <b>POLCA-Woo</b> after <b>POLCA</b> (POLars Cool Application) and <b>Woo</b> (Woodpecker), symbolizing thediscovery, search, and curation of information.                                                                           
+            </p>                                                                                                              
+          </div>                                                                                                              
+        </div>                                                                                                                
+      </div>                                                                                                                  
+    </section>
+    
     <section class="showcase" id="showcase">
       <div class="container">
         <div class="term-window reveal">
