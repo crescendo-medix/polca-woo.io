@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="./POLCA-Woo_リーフレット.pdf" alt="" style="max-width: 100%; height: auto;">
-</div>
+# POLCA-Woo
+POLCA-Woo は、**Polars**（Rust 実装の超高速 DataFrame エンジン）を処理コアに採用したデスクトップ型のビッグデータ操作（プロファイリング、ラングリング、分析・可視化）アプリケーションです。
 
-アプリは[ここからダウンロード](https://github.com/crescendo-medix/polca-woo.io/releases) して下さい。
+[ここからダウンロード](https://github.com/crescendo-medix/polca-woo.io/releases) して下さい。
