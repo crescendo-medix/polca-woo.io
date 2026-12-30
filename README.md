@@ -106,12 +106,12 @@ OSSの **Zarque-profiling** をそのまま統合。ボタン一つで、ビッ�
 
 ### Polars = Rust × Apache Arrow × 並列処理
 
-従来の pandas（Python）
+従来の pandas（Python）  
   → 逐次処理・GIL の制約・メモリ非効率
 
-POLCA-Woo（Polars）
-  → Rust 実装・SIMD 最適化・マルチスレッド並列処理
-  → pandas 比で 5〜50 倍の処理速度（データ規模・操作による）
+POLCA-Woo（Polars）  
+  → Rust 実装・SIMD 最適化・マルチスレッド並列処理  
+  → pandas 比で 5〜50 倍の処理速度（データ規模・操作による）  
 
 「ビッグデータを扱うたびに待ち時間でイライラする」&nbsp;——&nbsp;そんな時代は終わりました。
 
