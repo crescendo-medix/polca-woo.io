@@ -186,24 +186,22 @@ GUI で試行錯誤した処理を、そのまま **Polars Python スクリプ�
 
 ## 技術仕様（一覧）
 
-```
-処理エンジン:     Polars（Rust 実装・Apache Arrow ベース）
-UI:             React + TypeScript + Tauri 2
-データグリッド:   AG Grid（仮想スクロール対応）
-プロファイリング: Zarque-profiling（OSS 統合）
-対応 OS:        macOS / Windows 11
-対応ファイル形式: CSV・Parquet・JSON・Excel（.xlsx/.xls）
-```
+| 技術 | 内容 |
+|------|---------------|
+|処理エンジン|Polars（Rust 実装・Apache Arrow ベース）|
+|UI|React + TypeScript + Tauri 2| 
+|データグリッド|AG Grid（仮想スクロール対応）| 
+|プロファイリング|Zarque-profiling（OSS 統合）|  
+|対応 OS|macOS / Windows 11|
+|対応ファイル形式|CSV・Parquet・JSON・Excel（.xlsx/.xls）|
 
 ---
 
 ## Free から Pro へ、 いつでも
 
-```
-①  Pro プランのサブスクリプション開始
-②  発行されたトークンを POLCA-Woo の設定画面に入力
-③  即座に Pro 機能がアンロック — 再起動不要
-```
+①  Pro プランのサブスクリプション開始  
+②  発行されたトークンを POLCA-Woo の設定画面に入力  
+③  即座に Pro 機能がアンロック — 再起動不要  
 
 ---
 
