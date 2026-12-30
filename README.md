@@ -1,6 +1,5 @@
-<iframe
-      class="slide"
-      src="./POLCA-Woo_Readme.png"
-      height="500px"
-    ></iframe>
+<div align="center">
+  <img src="./POLCA-Woo_Readme.png" alt="" width="600">
+</div>
+
 アプリは[ここからダウンロード](https://github.com/crescendo-medix/polca-woo.io/releases) して下さい。
