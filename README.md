@@ -189,7 +189,6 @@ UI:             React + TypeScript + Tauri 2
 プロファイリング: Zarque-profiling（OSS 統合）
 対応 OS:        macOS / Windows 11
 対応ファイル形式: CSV・Parquet・JSON・Excel（.xlsx/.xls）
-多国語化:        9 言語
 ```
 
 ---
@@ -243,9 +242,7 @@ A. はい。Pro プランも、一定期間は インターネット接続なし
 
 ## 今すぐ始める
 
-```
 [ここからダウンロード](https://github.com/crescendo-medix/polca-woo.io/releases) すれば、Free プランは すぐに使用開始できます。Pro プランは サブスクリプションを購入して下さい。
-```
 
 ---
 
