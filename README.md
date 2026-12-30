@@ -46,7 +46,7 @@ AI-Powered（AI搭載）で&nbsp;——
 
 ---
 
-「ビッグな生データ」を「使えるデータ」にするまでの、4つのステップを1つのアプリで行います。
+「ビッグな生データ」を「使えるデータ」にするまでの、4つのステップを１つのアプリで行います。
 
 ![img_polca-woo](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3518003/6f961ac6-243c-4248-b108-4c5fdc72e0e4.png)
 
