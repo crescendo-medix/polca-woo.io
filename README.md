@@ -2,6 +2,7 @@
 # POLCA-Woo（W-O-O）  
 
 <br>
+
 > **AIとDXは&nbsp;データの品質向上&nbsp;が成功の決め手 です。**
 
 ---
