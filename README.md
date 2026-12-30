@@ -48,7 +48,7 @@ AI-Powered（AI搭載）で&nbsp;——
 
 「ビッグな生データ」を「使えるデータ」にするまでの、4つのステップを1つのアプリで行います。
 
-![img_polca-woo.png](./img_polca_woo.png)
+![img_polca-woo](http://./img_polca_woo.png "")
 
 ---
 
